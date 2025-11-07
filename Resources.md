@@ -12,3 +12,5 @@ Put links to useful resources here.
 ### Databases
 
 - [IGN detailed topology data](https://geoservices.ign.fr/bdtopo)
+  - Does not provide altitude data, but still a lot to work with
+- [IGN altitude map](https://geoservices.ign.fr/rgealti)
