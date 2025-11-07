@@ -4,6 +4,7 @@ Put links to useful resources here.
 ## Software
 - [QGIS](https://qgis.org/)
   - Open and visualise any map files (GeoJSON, GeoTIFF, asc, etc...)
+- [Delineator](https://github.com/mheberger/delineator)
 
 ## Data
 ### APIs
