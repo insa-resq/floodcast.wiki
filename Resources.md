@@ -5,6 +5,7 @@ Put links to useful resources here.
 - [QGIS](https://qgis.org/)
   - Open and visualise any map files (GeoJSON, GeoTIFF, asc, etc...)
 - [Delineator](https://github.com/mheberger/delineator)
+- [RichDEM](https://github.com/r-barnes/richdem)
 
 ## Data
 ### APIs
