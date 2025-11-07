@@ -14,3 +14,4 @@ Put links to useful resources here.
 - [IGN detailed topology data](https://geoservices.ign.fr/bdtopo)
   - Does not provide altitude data, but still a lot to work with
 - [IGN altitude map](https://geoservices.ign.fr/rgealti)
+- [Very accurate rainfull data](https://meteo.data.gouv.fr/datasets/669e23a7ce052a9e8521b75e)
