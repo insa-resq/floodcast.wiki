@@ -6,6 +6,7 @@ Put links to useful resources here.
   - Open and visualise any map files (GeoJSON, GeoTIFF, asc, etc...)
 - [Delineator](https://github.com/mheberger/delineator)
 - [RichDEM](https://github.com/r-barnes/richdem)
+- [WhiteboxTools](https://www.whiteboxgeo.com/)
 
 ## Data
 ### APIs
