@@ -7,6 +7,8 @@ Put links to useful resources here.
 - [Delineator](https://github.com/mheberger/delineator)
 - [RichDEM](https://github.com/r-barnes/richdem)
 - [WhiteboxTools](https://www.whiteboxgeo.com/)
+- [Pysheds](https://github.com/mdbartos/pysheds/blob/master/docs/flow-distance.md]
+  - Example of delineation with flow distance
 
 ## Data
 ### APIs
